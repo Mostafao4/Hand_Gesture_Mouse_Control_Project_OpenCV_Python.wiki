@@ -1,0 +1,1 @@
+This program uses your webcam to track your hand movements and control the mouse cursor using OpenCV, MediaPipe, and PyAutoGUI.
